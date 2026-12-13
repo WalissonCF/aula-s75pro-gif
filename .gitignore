@@ -1,0 +1,17 @@
+# ambiente local / local environment
+.venv/
+__pycache__/
+.DS_Store
+
+# GIFs, imagens e vídeos NÃO vão para o repositório (direitos autorais).
+# GIFs, images and videos are NOT committed (copyright).
+gifs/
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.mkv
+*.webm
